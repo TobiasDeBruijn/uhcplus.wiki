@@ -16,3 +16,7 @@ UhcPlus is based on a Module system, every module providing it's own little feat
 - Sword of Divinity
 - Team Inventory
 - Tree Full Remove
+- Diorite Damage
+- Light Anvil
+- Light Golden Apple
+- Sticks from Logs
