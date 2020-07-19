@@ -12,3 +12,5 @@ UhcPlus is a Bukkit plugin written for 1.1. UhcPlus allows you to automate Ultra
 - Scoreboard showing information about the game
 - Auto restart feature
 And more! Read through the rest of this wiki to find the rest!
+
+If you've got questions, or anything else to ask, or you just want to talk with someone, feel free to join the Discord [here](https://discord.com/invite/BrhNg7z)!
