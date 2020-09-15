@@ -20,3 +20,4 @@ UhcPlus is based on a Module system, every module providing it's own little feat
 - Light Anvil
 - Light Golden Apple
 - Sticks from Logs
+- Revive Module
